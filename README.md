@@ -1,91 +1,91 @@
-# 🚀 Transición al mundo del análisis de datos  
+# Luis Carlos Barrios Gómez
 
-Dando un giro hacia el mundo del **análisis de datos** con muchas ganas de aprender y crecer en este campo. Actualmente estoy completando un **Bootcamp en Big Data, Machine Learning e Inteligencia Artificial**. 📊  
+**Data Analyst Intern | Transformación Digital en Línea Directa Aseguradora**
 
-💼 Durante mi trayectoria en el **sector inmobiliario**, desarrollé habilidades comerciales clave como **negociación, estrategia de ventas, identificación de oportunidades y toma de decisiones**. Ahora quiero combinar esa experiencia con el análisis de datos para aportar valor desde otro enfoque.  
+Data Analytics · Business Intelligence · Digital Analytics
 
-## 🎯 Objetivo  
-🔍 Busco una oportunidad como **Analista de Datos en prácticas** para aplicar lo que estoy aprendiendo, desarrollar nuevas habilidades y seguir creciendo en este apasionante mundo.  
-## 🚀 Aptitudes & 🛠️ Herramientas  
+Madrid, España · [LinkedIn](https://www.linkedin.com/in/luiscarlosbarriosgomez/)
 
-<div style="display: flex; justify-content: space-between;">
+**Abierto a oportunidades laborales como Data Analyst, BI Analyst, Power BI Analyst, Reporting Analyst y Digital/Web Analyst.** Remoto desde España o híbrido/presencial en Madrid.
 
-  <div style="width: 45%;">
-    <h3 style="text-align: center;">🧩 Aptitudes</h3>
-    <ul>
-      <li>✅ Fidelización de clientes / Actitud servicial</li>
-      <li>🎯 Trabajo bajo objetivos y KPIs</li>
-      <li>🔍 Detección de oportunidades</li>
-      <li>🏢 Operatividad de negocio</li>
-      <li>🧩 Resolución de problemas</li>
-      <li>💡 Identificación de nuevas oportunidades de negocio</li>
-      <li>⏳ Gestión del tiempo</li>
-      <li>🤝 Trabajo en equipo</li>
-      <li>🚀 Proactividad</li>
-    </ul>
-  </div>
+## Sobre mí
 
-  <div style="width: 45%;">
-    <h3 style="text-align: center;">🔧 Herramientas</h3>
-    <ul>
-      <li> SQL</li>
-      <li> Python</li>
-      <li> Git</li>
-      <li> Power BI</li>
-      <li> Google Cloud</li>
-      <li> Apache Hadoop</li>
-      <li> Scala / Spark</li>
-    </ul>
-  </div>
+Trabajo como Data Analyst en prácticas en el área de Transformación Digital de Línea Directa Aseguradora, donde participo en el análisis de datos de canales digitales, seguimiento de KPIs y reporting para apoyar la toma de decisiones de negocio.
 
-</div>
+Mi formación en Big Data, Machine Learning e Inteligencia Artificial y mi trayectoria previa en gestión comercial e inmobiliaria me permiten combinar análisis técnico, visión de negocio y orientación a resultados.
 
+Me interesa especialmente transformar datos en información útil y fiable, así como aplicar automatización e inteligencia artificial a problemas concretos de análisis.
 
-## 💼 Experiencia Profesional  
+## Competencias y herramientas
 
-#### 📊 Analista de Datos | *Keepcoding* (2024 - Actualidad)  
-- **SQL avanzado, ETL y DataWarehouse:** PostgreSQL, BigQuery  
-- **Exploración y visualización de datos:** Power BI  
-- **Arquitectura Big Data:** Google Cloud (Clustering), Hadoop, Spark  
-- **Procesamiento de datos:** Scala/Spark  
+| Área | Herramientas y conocimientos | Contexto |
+| --- | --- | --- |
+| Business Intelligence y reporting | Power BI, Excel, DAX, Power Query, KPIs | Experiencia profesional |
+| Datos y consultas | SQL, Hive | Experiencia profesional en desarrollo |
+| Analítica digital | GA4, Omnibug, medición web y app | Experiencia profesional en desarrollo |
+| Programación y Big Data | Python, PostgreSQL, BigQuery, Spark, Google Cloud, ETL, Data Warehouse | Formación |
+| Calidad y modelado de datos | SQLite, Room, granularidad, validación y contratos de datos | Proyectos |
+| Automatización e IA | n8n, Git, flujos asistidos por IA | Proyectos y aprendizaje aplicado |
 
-#### 🏢 Comercial de Ventas | *Decathlon S.A.* (Mayo 2022 - Marzo 2024)  
-- **Orientación a resultados y KPIs**  
-- **Establecimiento de metas y análisis de rendimiento**  
-- **Toma de decisiones basada en datos**  
+## Experiencia profesional
 
-#### 🏢 Director | *Intext Real Estate, Madrid* (Julio 2020 - Mayo 2023)  
-- **Estrategia de negocio y desarrollo de clientes**  
-- **Gestión y liderazgo de equipos**  
-- **Innovación en procesos y estrategias de mercado**  
-- **Gestión financiera y presupuestaria**  
+### Línea Directa Aseguradora — Data Analyst Intern, Transformación Digital
+*Marzo de 2026 – actualidad*
 
-#### 🏠 Asesor Inmobiliario | *Estudio Las Ciudades S.L.* (Julio 2017 - Mayo 2020)  
-- **Sólidas habilidades de negociación y cierre**  
-- **Gerencia y liderazgo de equipos**  
-- **Estrategias de marketing y gestión de cartera de clientes**  
+- Análisis y seguimiento de KPIs de negocio y producto digital.
+- Participación en análisis de comportamiento web y app y validación de la medición digital.
+- Extracción, tratamiento y validación de datos mediante SQL/Hive y Excel.
+- Actualización de informes y evolución de dashboards existentes en Power BI, con comparativas temporales.
+- Colaboración con equipos del área digital para interpretar resultados y apoyar decisiones.
 
+### Trayectoria anterior
 
+| Empresa | Puesto | Periodo |
+| --- | --- | --- |
+| Decathlon | Vendedor deportivo, técnico de bicicletas y gestión de taller | Ago. 2022 – ago. 2024 |
+| Intext Real Estate | Socio, responsable comercial y gestión de equipos | Mayo 2020 – jul. 2023 |
+| Neinor Homes | Gestor de activos | Nov. 2020 – feb. 2021 |
+| Estudio Las Ciudades | Gerente inmobiliario adjunto | Dic. 2018 – jul. 2020 |
+| Estudio Las Ciudades | Consultor inmobiliario | Jun. 2017 – dic. 2018 |
 
+Esta experiencia me ha permitido desarrollar competencias transferibles en seguimiento de indicadores, estrategia comercial, gestión de equipos, coordinación operativa y resolución de problemas.
 
-## 🎓 Formación Académica  
+## Proyectos destacados
 
-- **🚀 Bootcamp en Big Data, Machine Learning e IA**  
-  📍 *Keepcoding* | *2024 - Actualidad*  
+### PigPocket — Data Analytics aplicado a finanzas personales
+Proyecto colaborativo en desarrollo.
 
-- **🔧 Ingeniería Industrial en Mecánica**  
-  📍 *Universidad de Valladolid* | *2013 - 2017*  
+- Captura y transformación de notificaciones en registros estructurados, con persistencia local y clasificación.
+- Auditoría SQL, granularidad y calidad del dato.
+- Contrato de datos común y validación de parsers para distintas fuentes.
 
-- **📚 Bachillerato Tecnológico**  
-  📍 *Instituto Jorge Manrique* | *2011 - 2013*  
+El trabajo actual distingue componentes probados de funcionalidades todavía pendientes de integración.
 
+**Tecnologías:** SQL, SQLite, Room, Kotlin.
 
+### CareerOS AI — Automatización e ingeniería de agentes
+Proyecto personal en desarrollo orientado a la gestión de la empleabilidad.
 
+- Organización de contexto, fuentes de evidencia y procedimientos reutilizables.
+- Flujos asistidos por IA con evaluación y supervisión humana.
+- Pruebas de producción editorial y trazabilidad de versiones.
 
-## 📌 Proyectos Destacados
+### Automatización de ofertas laborales con n8n
+Proyecto en desarrollo orientado a integrar alertas de empleo, estructurar registros y reducir duplicidades.
 
-Power BI: https://github.com/Luis-Car-199/BOOT_BIG_DATA_LC/tree/c5929e67a3033fdd5443af522604aac97766c43b/Power%20BI
+**Tecnologías:** n8n, Gmail, Google Sheets, modelos de lenguaje.
 
-SQL: (BigQuery) https://github.com/Luis-Car-199/BOOT_BIG_DATA_LC/tree/c5929e67a3033fdd5443af522604aac97766c43b/SQL_DW
+### Proyectos formativos de Data Analytics y Big Data
+Ejercicios y proyectos realizados durante mi formación en KeepCoding, con foco en SQL, Power BI, procesamiento y arquitectura de datos.
 
-Arquitectura de datos: https://github.com/Luis-Car-199/BOOT_BIG_DATA_LC/tree/c5929e67a3033fdd5443af522604aac97766c43b/Arquitectura%20de%20datos
+Los repositorios de trabajo de estos proyectos se mantienen privados. No se exponen datos personales, información corporativa ni código confidencial.
+
+## Formación
+
+- **KeepCoding:** Bootcamp en Big Data, Machine Learning e Inteligencia Artificial — formación finalizada.
+- **Universidad de Valladolid:** estudios universitarios en Ingeniería Mecánica (2013–2017, sin titulación finalizada).
+
+## Contacto
+
+Si buscas incorporar un perfil de Data Analytics que combine visión de negocio, análisis de datos y aprendizaje continuo, puedes contactar conmigo a través de [LinkedIn](https://www.linkedin.com/in/luiscarlosbarriosgomez/).
+
