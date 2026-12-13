@@ -1,0 +1,4 @@
+-- Ejemplo sintético preparado con asistencia de IA; ejecutar en una base SQLite vacía.
+CREATE TABLE orders (order_id INTEGER PRIMARY KEY, order_date TEXT NOT NULL, channel TEXT NOT NULL, status TEXT NOT NULL, amount_cents INTEGER NOT NULL CHECK(amount_cents>=0));
+INSERT INTO orders VALUES (1,'2026-01-03','web','completed',3500),(2,'2026-01-04','app','completed',2500),(3,'2026-01-05','web','cancelled',1200),(4,'2026-01-06','app','completed',4000),(5,'2026-02-01','web','completed',5000),(6,'2026-02-02','app','completed',3000),(7,'2026-02-03','web','completed',2000),(8,'2026-02-04','app','cancelled',1500);
+SELECT substr(order_date,1,7) AS month, channel, COUNT(*) AS orders, SUM(CASE WHEN status='completed' THEN 1 ELSE 0 END) AS completed_orders, SUM(CASE WHEN status='completed' THEN amount_cents ELSE 0 END) AS revenue_cents FROM orders GROUP BY 1,2 ORDER BY 1,2;
