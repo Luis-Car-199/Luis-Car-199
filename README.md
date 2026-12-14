@@ -8,6 +8,8 @@ Madrid, España · [LinkedIn](https://www.linkedin.com/in/luiscarlosbarriosgomez
 
 **Abierto a oportunidades laborales como Data Analyst, BI Analyst, Power BI Analyst, Reporting Analyst y Digital/Web Analyst.** Remoto desde España o híbrido/presencial en Madrid.
 
+**[Portfolio público: ejemplos SQL y diseño de reporting BI](portfolio/README.md)**
+
 ## Sobre mí
 
 Trabajo como Data Analyst en prácticas en el área de Transformación Digital de Línea Directa Aseguradora, donde participo en el análisis de datos de canales digitales, seguimiento de KPIs y reporting para apoyar la toma de decisiones de negocio.
@@ -78,7 +80,7 @@ Proyecto en desarrollo orientado a integrar alertas de empleo, estructurar regis
 ### Proyectos formativos de Data Analytics y Big Data
 Ejercicios y proyectos realizados durante mi formación en KeepCoding, con foco en SQL, Power BI, procesamiento y arquitectura de datos.
 
-Los repositorios de trabajo de estos proyectos se mantienen privados. No se exponen datos personales, información corporativa ni código confidencial.
+Los repositorios de trabajo de estos proyectos se mantienen privados. El [portfolio público](portfolio/README.md) incluye demostraciones sintéticas preparadas con asistencia de IA, separadas de mi experiencia profesional y de los proyectos privados. No se exponen datos personales, información corporativa ni código confidencial.
 
 ## Formación
 
